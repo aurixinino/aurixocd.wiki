@@ -3,7 +3,7 @@ On Chip Debugger application for AURIX™
 
 ***
 
-#Intro
+# Intro
 Starts the Debug program, which you can use to test and debug AURIX™ executable programs already loaded into related memory (e.g. Flash and SRAM memories).
 
 For more details visit: https://aurixocd.blogspot.com/
