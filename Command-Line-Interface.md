@@ -1,5 +1,3 @@
-# Command Line Interface
-
 ## Use
 
 * -help:      print this help.
