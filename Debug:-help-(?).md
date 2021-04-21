@@ -1,5 +1,5 @@
 ## Use
-Displays the tool interactive interface
+Displays the tool interactive interface (see also https://github.com/aurixinino/aurixocd/wiki/Tool-Interactive-User-Interface)
 
 ## Examples
 
