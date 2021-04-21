@@ -1,7 +1,7 @@
 ## Use
 Displays the contents of one or more central-processing-unit (CPU) registers.
 
-##Examples
+## Examples
 
 ### Core registers display
 IP 0x80000294 State Running  Enter command: r
