@@ -2,11 +2,11 @@
 
 this group of commands the step by step CPU debug activity. With that you can run, stop and step the execution of the selected CPU (also called core in a multi-core system on chip - as AURIX products).
 Once the tool is in execution and the User Interactive interface is activated (e.g. when tool prompt is '>Enter command:'), you can:
-* run: to execute the program currently in memory
-* g: to execute the program currently in memory for the current instruction pointer (e.g. 'IP 0xA0000020')
-* stop: to stop the current program execution 
-* step: to execute the current instruction and then stop again
-* step <steps>: to execute a 'steps' number of instructions and then stop again
+* `run`: to execute the program currently in memory
+* `g`: to execute the program currently in memory for the current instruction pointer (e.g. 'IP 0xA0000020')
+* `stop`: to stop the current program execution 
+* `step`: to execute the current instruction and then stop again
+* `step `<steps>: to execute a 'steps' number of instructions and then stop again
 
 ## Examples
 
