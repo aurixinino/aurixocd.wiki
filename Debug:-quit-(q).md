@@ -1,5 +1,5 @@
 ## Use
-Stops the Debug session. After you type q, control returns to MS-DOS.
+Stops the Debug session. After you type q, control returns to MS-DOS. Such can be achieved by: `q` or `quit`.
 
 ## Examples
 
