@@ -5,13 +5,64 @@ The tool starts with a simple interactive user interface, such is a kind of clon
 <table style="width:100%">
   <tr>
     <th>Description</th>
-    <th>Command</th>
+    <th>Long Command</th>
+    <th>Short Command</th>
   </tr>
   <tr>
     <td>Control core</td>
+    <td> run, stop, step </td>
     <td>tbd</td>
   <tr>
     <td>Reset (and Halt)</td>
     <td>rst, rsthlt</td>
+    <td> N.A.</td>
+ </tr>
+  <tr>
+    <td>Dump memory</td>
+    <td>dump</td>
+    <td>d</td>
+ </tr>
+  <tr>
+    <td>ASCII viewer</td>
+    <td>ascii</td>
+    <td>a</td>
+ </tr>
+  <tr>
+    <td>ASCII viewer</td>
+    <td>seek</td>
+    <td>s</td>
+ </tr>
+  <tr>
+    <td>Read 32 bit word</td>
+    <td>read</td>
+    <td>r32</td>
+ </tr>
+  <tr>
+    <td>Read 8 bit byte</td>
+    <td>r8</td>
+    <td>r8</td>
+ </tr>
+  <tr>
+    <td>Write 32 bit word</td>
+    <td>write</td>
+    <td>w32</td>
+ </tr>
+  <tr>
+    <td>Write 8 bit byte</td>
+    <td>w8</td>
+    <td>w8</td>
+ </tr>
+
+  <tr>
+    <td>Help</td>
+    <td>help</td>
+    <td>?</td>
+ </tr>
+  <tr>
+    <td>Exit</td>
+    <td>exit</td>
+    <td>q</td>
  </tr>
 </table>
+
+**Note:** the command list is growing and will have to be updated. In any case the tool display the available interactive command line with the help command '?', so always reference to it!
