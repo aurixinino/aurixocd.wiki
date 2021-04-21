@@ -1,3 +1,23 @@
 # Command Line Interface
 
-TODO: not yet implemented
+## Use
+
+* -help:      print this help.
+* -about:     gives the GitHub location where to find the latest version.
+* -mcdapilib: permit to set the DAS API Library name (e.g.mcdxdas.dll).
+* -serverIP:  permit to set the DAS server address for remote connection to target (e.g. localhost).
+* -key:       permit to set the device key in case it requires one to permit the debug access.
+
+**Note:** for the latest CLI, always reference to the latest by invoking 'AurixDebugger.exe -help'.
+
+## Examples
+
+### Change DAS server IP address
+
+If you need to debug a target device that is not connected to the same PC where you are working, but is reachable by your LAN, you can enable the remote debugging by: 'AurixDebugger.exe -serverIP 128.165.67.2'.
+
+**Note:** you must be sure that at such IP address there is a PC with DAS installed and at least one Infineon product connected and powered to it.
+
+### Provide device Key in order to enable On Chip Debugging access
+
+If your target device (e.g. TC275x) has an installed key, you can only enable the debug by providing such key. This can be done by: 'AurixDebugger.exe -key 12345' (where 12345 is just an nick number).
