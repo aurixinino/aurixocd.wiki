@@ -1,5 +1,5 @@
 ## Use
-Displays the tool interactive interface (see also https://github.com/aurixinino/aurixocd/wiki/Tool-Interactive-User-Interface)
+Displays the tool interactive interface (see also [Interactive User Interface](https://github.com/aurixinino/aurixocd/wiki/Tool-Interactive-User-Interface)). Such can be achieved by: `?` or `help`.
 
 ## Examples
 
