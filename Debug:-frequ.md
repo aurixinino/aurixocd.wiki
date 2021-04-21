@@ -1,5 +1,6 @@
 ## Use
-to change the JTAG frequency and therefore adapt the communication speed between the DAS wiggler and the target device. The command 'freq' can be used
+to change the JTAG frequency and therefore adapt the communication speed between the DAS wiggler and the target device. The command 'freq' can be used, as:
+`frequ <f_hz>`
 
 ## Examples
 
