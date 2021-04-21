@@ -19,3 +19,12 @@ If you need to debug a target device that is not connected to the same PC where 
 ### Provide device Key in order to enable On Chip Debugging access
 
 If your target device (e.g. TC275x) has an installed key, you can only enable the debug by providing such key. This can be done by: 'AurixDebugger.exe -key 12345' (where 12345 is just an nick number).
+
+### Ask for command line interface help
+BY typing 'AurixDebugger.exe -help' you will get the tool command line help-
+
+### Ask for documentation and latest version
+BY typing 'AurixDebugger.exe -about' you will get the list of GitHub links to the code repository and this documentation.
+
+
+
