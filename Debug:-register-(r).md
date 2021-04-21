@@ -1,5 +1,5 @@
 ## Use
-Displays the contents of one or more central-processing-unit (CPU) registers.
+Displays the contents of one or more central-processing-unit (CPU) registers. Such can be achieved by: `r`.
 
 ## Examples
 
