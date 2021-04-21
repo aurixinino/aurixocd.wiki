@@ -11,7 +11,7 @@ The tool starts with a simple interactive user interface, such is a kind of clon
   <tr>
     <td>Control core</td>
     <td> run, stop, step </td>
-    <td>tbd</td>
+    <td>g: run (go)</td>
   <tr>
     <td>Reset (and Halt)</td>
     <td>rst, rsthlt</td>
