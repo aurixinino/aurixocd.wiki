@@ -4,13 +4,13 @@ On Chip Debugger application for AURIX™
 ***
 
 # Intro
-Starts the Debug program, which you can use to test and debug AURIX™ executable programs already loaded into related memory (e.g. Flash and SRAM memories).
+It's a Debug program, which you can use to test and debug AURIX™ executable programs already loaded into related memory (e.g. Flash and SRAM memories).
 
 For more details visit: https://aurixocd.blogspot.com/
 
 # Documentation and User Guide
 
-To learn about tool usage, read before the [Command Line Interface documentation](https://github.com/aurixinino/aurixocd/wiki/Command-Line-Interface) and then the [Tool Interactive User Interface](https://github.com/aurixinino/aurixocd/wiki/Tool-Interactive-User-Interface).
+To learn about tool usage, read before the [Command Line Interface documentation](https://github.com/aurixinino/aurixocd/wiki/Command-Line-Interface) and then the [Tool Interactive User Interface](https://github.com/aurixinino/aurixocd/wiki/Tool-Interactive-User-Interface). <br>
 **Note:** The step by step tutorial is available at: https://aurixocd.blogspot.com/
 
 ### Disclaimers
