@@ -12,21 +12,21 @@ Once the tool is in execution and the User Interactive interface is activated (e
 ## Examples
 
 ### Runs the program currently in memory
-IP 0xA0000020 State Debug    Enter command: **g**
+<br>IP 0xA0000020 State Debug    Enter command: **g**
 
 ### Runs the program currently in memory
-IP 0xA0000020 State Debug    Enter command: **run**
+<br>IP 0xA0000020 State Debug    Enter command: **run**
 
 ### Stops the program execution
-IP 0x8000362E State Running  Enter command: **stop**
+<br>IP 0x8000362E State Running  Enter command: **stop**
 
 ### Step the core execution
-IP 0xA0000020 State Debug    Enter command: **step**
-IP 0xA0000024 State Debug    Enter command: **step**
-IP 0x800014CE State Debug    Enter command: **step**
+<br>IP 0xA0000020 State Debug    Enter command: **step**
+<br>IP 0xA0000024 State Debug    Enter command: **step**
+<br>IP 0x800014CE State Debug    Enter command: **step**
 **Note:** at each 'step' command the IP address is increased. In case of linear execution the IP increments by +4h (32bit machine, 4x 8bits). In case of jump execution the IP will be not be adjacent to the previous addresses.
 
 ### repeated Steps
-IP 0x800014D0 State Debug    Enter command: rsthlt
-IP 0xA0000020 State Debug    Enter command: **step 3**
-IP 0x800014C6 State Debug    Enter command:
+<br>IP 0x800014D0 State Debug    Enter command: rsthlt
+<br>IP 0xA0000020 State Debug    Enter command: **step 3**
+<br>IP 0x800014C6 State Debug    Enter command:
