@@ -6,8 +6,8 @@ Once the tool is in execution and the User Interactive interface is activated (e
 * `g`: to execute the program currently in memory for the current instruction pointer (e.g. 'IP 0xA0000020')
 * `stop`: to stop the current program execution 
 * `step`: to execute the current instruction and then stop again
-* `step `<steps>: to execute a 'steps' number of instructions and then stop again
-* 'trace': to (see [https://github.com/aurixinino/aurixocd/wiki/Debug:-trace-(t)](Debug: trace))
+* `step <steps>`: to execute a 'steps' number of instructions and then stop again
+* `trace`: to execute one instruction and display the modified CPU registers, and the decoded form of the instruction executed (see [debug trace](https://github.com/aurixinino/aurixocd/wiki/Debug:-trace-(t)))
 
 ## Examples
 
