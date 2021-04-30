@@ -10,6 +10,11 @@
 
 ## Examples
 
+* AurixDebugger.exe -serverIP localhost
+* AurixDebugger.exe -help
+* AurixDebugger.exe -about
+* AurixDebugger.exe -key ABCD
+
 ### Change DAS server IP address
 
 If you need to debug a target device that is not connected to the same PC where you are working, but is reachable by your LAN, you can enable the remote debugging by: 'AurixDebugger.exe -serverIP 128.165.67.2'.
