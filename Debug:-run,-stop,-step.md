@@ -7,6 +7,7 @@ Once the tool is in execution and the User Interactive interface is activated (e
 * `stop`: to stop the current program execution 
 * `step`: to execute the current instruction and then stop again
 * `step `<steps>: to execute a 'steps' number of instructions and then stop again
+* 'trace': to (see [https://github.com/aurixinino/aurixocd/wiki/Debug:-trace-(t)](Debug: trace))
 
 ## Examples
 
