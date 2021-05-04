@@ -8,6 +8,10 @@ It's a Debug program, which you can use to test and debug AURIX™ executable pr
 
 For more details visit: https://aurixocd.blogspot.com/
 
+# Usage
+* AurixDebugger.exe 
+* ... for advanced user cases, see [Command Line Interface documentation](https://github.com/aurixinino/aurixocd/wiki/Command-Line-Interface) and then the [Tool Interactive User Interface](https://github.com/aurixinino/aurixocd/wiki/Tool-Interactive-User-Interface).
+
 # Documentation and User Guide
 
 To learn about tool usage, read before the [Command Line Interface documentation](https://github.com/aurixinino/aurixocd/wiki/Command-Line-Interface) and then the [Tool Interactive User Interface](https://github.com/aurixinino/aurixocd/wiki/Tool-Interactive-User-Interface). <br>
