@@ -10,6 +10,7 @@
 
 ## Examples
 
+* AurixDebugger.exe 
 * AurixDebugger.exe -serverIP localhost
 * AurixDebugger.exe -help
 * AurixDebugger.exe -about
