@@ -2,7 +2,7 @@
 
 this command perform step by step CPU debug activity. With that you can execute one instruction and display the modified CPU registers, and the decoded form of the instruction executed.
 Once the tool is in execution and the User Interactive interface is activated (e.g. when tool prompt is '>Enter command:'), you can:
-* `g`: to execute the program currently in memory from the current instruction pointer (e.g. 'IP 0xA0000020') and display the modification done to theCPU registers.
+* `t`: to execute the program currently in memory from the current instruction pointer (e.g. 'IP 0xA0000020') and display the modification done to theCPU registers.
 
 The trace (t) command executes:
 1. capture CPU registers (D0..15 / A0..5) content before instruction execution 
