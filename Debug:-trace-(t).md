@@ -14,11 +14,11 @@ The trace (t) command executes:
 ## Examples
 
 ### Executes one instruction and displays the modified CPU registers
->IP 0x8000026E State Running  Enter command: rsthlt
-<br>>IP 0xA0000020 State Debug    Enter command: **t**
+IP 0x8000026E State Running  Enter command: rsthlt
+<br>IP 0xA0000020 State Debug    Enter command: **t**
 
 <br>PC@0xA0000020 INSTRUCTION 0xF8000091 (MOVH.A - Move High to Address - MOVH.AA[c], const16)
 <br> modify the following registers:
 <br>   A15=0xF8000528 => A15=0x80000000
 <br>
-<br>>IP 0xA0000024 State Debug    Enter command:
+<br>IP 0xA0000024 State Debug    Enter command:
