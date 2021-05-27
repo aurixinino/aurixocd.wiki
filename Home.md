@@ -21,4 +21,4 @@ To learn about tool usage, read before the [Command Line Interface documentation
 All information and software available on this website is provided AS IS, without any warranty, either express or implied, including, but not limited to, the implied warranties of merchantability, fitness for a particular purpose or non-infringement, other than those warranties which are imposed by and incapable of exclusion, restriction or modification under the laws applicable to this agreement.
 
 ## Guide Content
-to get the full tool documentation, just scope this Wiki documentation..
+To get the full tool documentation, just scope this Wiki documentation..
