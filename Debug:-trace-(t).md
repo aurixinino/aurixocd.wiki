@@ -22,3 +22,6 @@ IP 0x8000026E State Running  Enter command: rsthlt
 <br>   A15=0xF8000528 => A15=0x80000000
 <br>
 <br>IP 0xA0000024 State Debug    Enter command:
+
+## Tutorial
+See: https://aurixocd.blogspot.com/2021/04/lets-build-our-own-on-chip-debugger_28.html
