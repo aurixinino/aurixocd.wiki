@@ -64,3 +64,6 @@ The tool starts with a simple interactive user interface, such is a kind of clon
 </table>
 
 **Note:** the command list is growing and will have to be updated. In any case the tool display the available interactive command line with the help command '?', so always reference to it!
+
+## Tutorial
+See: https://aurixocd.blogspot.com/2021/04/lets-build-our-own-on-chip-debugger_27.html
