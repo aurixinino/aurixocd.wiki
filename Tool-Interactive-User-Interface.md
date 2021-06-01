@@ -8,7 +8,7 @@ The tool starts with a simple interactive user interface, such is a kind of clon
     <th>Guide Link</th>
   </tr>
   <tr>
-    <td>Control Execution</td>
+    <td>Control CPU Execution</td>
     <td> run, stop, step </td>
     <td>g: run (go), t: trace</td>
     <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-run,-stop,-step">Debug:-run,-stop,-step</a> - <br>
