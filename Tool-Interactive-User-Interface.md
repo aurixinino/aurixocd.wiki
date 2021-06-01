@@ -8,15 +8,16 @@ The tool starts with a simple interactive user interface, such is a kind of clon
     <th>Guide Link</th>
   </tr>
   <tr>
-    <td>Control core</td>
+    <td>Control Execution</td>
     <td> run, stop, step </td>
     <td>g: run (go), t: trace</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-run,-stop,-step">Debug:-run,-stop,-step</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-run,-stop,-step">Debug:-run,-stop,-step</a> - <br>
+         <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-trace-(t)">Debug:trace</a> </td>
   <tr>
     <td>Reset (and Halt)</td>
     <td>rst, rsthlt</td>
     <td> N.A.</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-reset-(rst)">Debug: reset</a> - 
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-reset-(rst)">Debug: reset</a> - <br>
          <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-reset-and-halt-(rsthlt)">Debug: reset and halt</a> </td>
  </tr>
   <tr>
