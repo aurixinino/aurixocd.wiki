@@ -24,43 +24,43 @@ The tool starts with a simple interactive user interface, such is a kind of clon
     <td>Dump memory</td>
     <td>dump</td>
     <td>d</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-Dump">Debug:dump</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-Dump">Debug: dump</a> </td>
  </tr>
   <tr>
     <td>ASCII viewer</td>
     <td>ascii</td>
     <td>a</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-ASCII">Debug:ascii</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-ASCII">Debug: ascii</a> </td>
  </tr>
   <tr>
     <td>ASCII seek</td>
     <td>seek</td>
     <td>s</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-Seek">Debug:seek</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-Seek">Debug: seek</a> </td>
  </tr>
   <tr>
     <td>Read 32 bit word</td>
     <td>read</td>
     <td>r32</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-read">Debug:read</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-read">Debug: read</a> </td>
  </tr>
   <tr>
     <td>Read 8 bit byte</td>
     <td>r8</td>
     <td>r8</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-r8">Debug:r8</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-r8">Debug: r8</a> </td>
  </tr>
   <tr>
     <td>Write 32 bit word</td>
     <td>write</td>
     <td>w32</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-write">Debug:write</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-write">Debug: write</a> </td>
  </tr>
   <tr>
     <td>Write 8 bit byte</td>
     <td>w8</td>
     <td>w8</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-w8">Debug:w8</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-w8">Debug: w8</a> </td>
  </tr>
   <tr>
     <td>Help</td>
