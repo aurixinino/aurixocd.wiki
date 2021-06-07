@@ -6,7 +6,7 @@ On Chip Debugger application for AURIX™
 # Intro
 It's a Debug program, which you can use to test and debug AURIX™ executable programs already loaded into related memory (e.g. Flash and SRAM memories).
 
-For more details visit: https://aurixocd.blogspot.com/
+For more details and step-by-step tutorials, visit: https://aurixocd.blogspot.com/
 
 # Usage
 * AurixDebugger.exe 
