@@ -21,6 +21,12 @@ The tool starts with a simple interactive user interface, such is a kind of clon
          <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-reset-and-halt-(rsthlt)">Debug: reset and halt</a> </td>
  </tr>
   <tr>
+    <td>Set IP breakpoint</td>
+    <td>bptt</td>
+    <td> N.A.</td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/.">Debug: bpt</a> </td>
+ </tr>
+  <tr>
     <td>Dump memory</td>
     <td>dump</td>
     <td>d</td>
