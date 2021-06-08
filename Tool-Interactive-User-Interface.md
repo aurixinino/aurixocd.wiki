@@ -22,7 +22,7 @@ The tool starts with a simple interactive user interface, such is a kind of clon
  </tr>
   <tr>
     <td>Set IP breakpoint</td>
-    <td>bptt</td>
+    <td>bpt</td>
     <td> N.A.</td>
     <td> <a href="https://github.com/aurixinino/aurixocd/wiki/.">Debug: bpt</a> </td>
  </tr>
