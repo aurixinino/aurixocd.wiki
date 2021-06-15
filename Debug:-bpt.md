@@ -14,5 +14,11 @@ resulting into:
  modify the following registers:
   D15?0x00000980 => D15=0x00000000
 
+### ReSet Breakpoint
+IP 0x80000294 State Running  Enter command: bpt 
+
+resulting into:
+  breakpoint is resetted and execution will not stop at any address
+
 ## Tutorial
 See: https://aurixocd.blogspot.com/2021/06/lets-set-breakpoint.html
