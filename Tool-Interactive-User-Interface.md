@@ -76,6 +76,12 @@ The tool starts with a simple interactive user interface, such is a kind of clon
     <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-w8">Debug: w8</a> </td>
  </tr>
   <tr>
+    <td>Change JTAG frequency</td>
+    <td>frequ</td>
+    <td>n.a</td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-frequ">Debug: frequ</a> </td>
+ </tr>
+  <tr>
     <td>Help</td>
     <td>help</td>
     <td>?</td>
