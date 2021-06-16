@@ -36,8 +36,9 @@ BY typing 'AurixDebugger.exe -about' you will get the list of GitHub links to th
 
 ### Ask for tool version
 BY typing 'AurixDebugger.exe -ver' you will get the tool version string.
+See: https://aurixocd.blogspot.com/2021/06/lets-retrieve-on-chip-debugger.html
 
 ## Tutorial
 See: https://aurixocd.blogspot.com/2021/04/lets-build-our-own-on-chip-debugger_21.html
-See: 
+
 
