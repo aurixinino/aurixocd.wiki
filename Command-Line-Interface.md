@@ -34,6 +34,10 @@ BY typing 'AurixDebugger.exe -help' you will get the tool command line help-
 ### Ask for documentation and latest version
 BY typing 'AurixDebugger.exe -about' you will get the list of GitHub links to the code repository and this documentation.
 
+### Ask for tool version
+BY typing 'AurixDebugger.exe -ver' you will get the tool version string.
+
 ## Tutorial
 See: https://aurixocd.blogspot.com/2021/04/lets-build-our-own-on-chip-debugger_21.html
+See: 
 
