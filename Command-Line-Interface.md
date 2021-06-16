@@ -2,6 +2,7 @@
 
 * -help:      print this help.
 * -about:     gives the GitHub location where to find the latest version.
+* -ver:       returns the tool version string in the format of Major.Minor.Step
 * -mcdapilib: permit to set the DAS API Library name (e.g.mcdxdas.dll).
 * -serverIP:  permit to set the DAS server address for remote connection to target (e.g. localhost).
 * -key:       permit to set the device key in case it requires one to permit the debug access.
@@ -15,6 +16,7 @@
 * AurixDebugger.exe -help
 * AurixDebugger.exe -about
 * AurixDebugger.exe -key ABCD
+* AurixDebugger.exe -ver
 
 ### Change DAS server IP address
 
