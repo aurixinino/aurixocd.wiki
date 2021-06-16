@@ -18,7 +18,7 @@ The tool starts with a simple interactive user interface, such is a kind of clon
     <td>Core registers</td>
     <td>n.a.</td>
     <td>r</td>
-    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-Dump">Debug: dump</a> </td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-register-(r)">Debug: r</a> </td>
  </tr>
   <tr>
     <td>Reset (and Halt)</td>
