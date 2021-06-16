@@ -13,6 +13,13 @@ The tool starts with a simple interactive user interface, such is a kind of clon
     <td>g: run (go), t: trace</td>
     <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-run,-stop,-step">Debug:-run,-stop,-step</a> - <br>
          <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-trace-(t)">Debug: trace</a> </td>
+ </tr>
+  <tr>
+    <td>Core registers</td>
+    <td>n.a.</td>
+    <td>r</td>
+    <td> <a href="https://github.com/aurixinino/aurixocd/wiki/Debug:-Dump">Debug: dump</a> </td>
+ </tr>
   <tr>
     <td>Reset (and Halt)</td>
     <td>rst, rsthlt</td>
